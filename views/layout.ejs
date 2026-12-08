@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title><%= title %> | Event Hub</title>
+<!-- PA0705: Bootstrap and Bootstrap Icons -->
+<link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css"><link rel="stylesheet" href="/vendor/icons/bootstrap-icons.css">
+<!-- PA0703: custom stylesheet -->
+<link rel="stylesheet" href="/style.css"></head>
+<body>
+<!-- PA0701 and PA0702: shared layout and partials -->
+<%- include('partials/header') %>
+<main class="container py-5 flex-grow-1"><%- body %></main>
+<%- include('partials/footer') %>
+<script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script><script src="/events.js"></script>
+</body></html>
